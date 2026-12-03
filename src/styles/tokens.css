@@ -1,0 +1,37 @@
+:root {
+  /* Pertamina Corporate Palette */
+  --color-primary: #ED1C24;
+  --color-primary-hover: #D4171E;
+  --color-primary-soft: rgba(237, 28, 36, 0.08);
+  --color-secondary: #00A651;
+  --color-secondary-soft: rgba(0, 166, 81, 0.1);
+  --color-tertiary: #006CB8;
+  --color-tertiary-soft: rgba(0, 108, 184, 0.1);
+
+  /* Surfaces & Text */
+  --color-bg: #F7F7F7;
+  --color-surface: #FFFFFF;
+  --color-heading: #111827;
+  --color-text: #333333;
+  --color-muted: #6B7280;
+  --color-border: #E0E0E0;
+  --color-error-bg: #FEF2F2;
+
+  /* Status Colors */
+  --status-pending: #F59E0B;
+  --status-approved: #00A651;
+  --status-rejected: #ED1C24;
+  --status-fulfilled: #006CB8;
+
+  /* Elevation & Geometry */
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --radius-input: 12px;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-sticky: 0 -4px 16px rgba(0, 0, 0, 0.06);
+  --focus-ring: 0 0 0 3px rgba(237, 28, 36, 0.15);
+
+  /* Layout */
+  --header-height: 56px;
+  --max-container-width: 520px;
+}
